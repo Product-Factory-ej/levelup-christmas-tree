@@ -4,6 +4,6 @@
 //       (Legacy API Keys 탭의 anon public 키도 됩니다)
 // 이 키는 브라우저에 공개되는 용도라 넣어도 괜찮아요. Secret key / service_role 키는 절대 넣지 마세요.
 window.TREE_CONFIG = {
-  url: "",
-  anonKey: ""
+  url: "https://lwrhyzxxgxermjgztewx.supabase.co",
+  anonKey: "sb_publishable_17D8ZAjFPgu8iGWbpaOOXA_Int6-OU_"
 };
